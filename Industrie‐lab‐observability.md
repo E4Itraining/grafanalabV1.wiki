@@ -27,13 +27,13 @@ Le tout orchestré autour d’un pipeline **OpenTelemetry-first**.
 ```
                  ┌──────────────────────────────────────────────────────────┐
                  │                        INDUSTRIE                         │
-                 │    (machines, lignes, SCADA, capteurs, IA, opérateurs)   │
+                 │    (machines, lignes, SCADA, capteurs, opérateurs)   │
                  └──────────────────────────────────────────────────────────┘
                                       │
                                       ▼
                       ┌────────────────────────────────┐
                       │      Industrial Simulator       │
-                      │  (OT, IT, IA events generator)  │
+                      │  (OT, IT,)  │
                       └────────────────────────────────┘
                                       │ OTEL
                                       ▼
@@ -49,14 +49,14 @@ Le tout orchestré autour d’un pipeline **OpenTelemetry-first**.
            ▼                        ▼                          ▼
 ┌───────────────────┐   ┌────────────────────┐     ┌───────────────────────────┐
 │  VictoriaMetrics   │   │      Tempo        │     │         OpenSearch        │
-│ (Time Series DB)   │   │ (Distributed Tracing) │ │ (Logs, IA events, NLP) │
+│ (Time Series DB)   │   │ (Distributed Tracing) │ │ (Logs) │
 └───────────────────┘   └────────────────────┘     └───────────────────────────┘
            └──────────────────────────┬───────────────────────────────┘
                                       ▼
                          ┌───────────────────────────────┐
                          │            Grafana             │
                          │ - Dashboards IT/OT             │
-                         │ - IA Observability             │
+                         │ -              │
                          │ - SCADA / OPC-UA / Modbus      │
                          │ - Logs / Traces / Metrics      │
                          └───────────────────────────────┘
