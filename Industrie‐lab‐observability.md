@@ -4,9 +4,9 @@
 
 #  **Architecture d’Observabilité Industrielle – IT / OT / IA (Open Source & Souveraine)**
 
-Ce document présente l’architecture complète d’un pipeline d’observabilité industrialisé, unifiant **données OT**, **signaux IT**, **événements IA**, et **pilotage global** dans une stack entièrement **open source**, **souveraine**, et **reproductible**.
+Ce document présente l’architecture complète d’un pipeline d’observabilité industrialisé, unifiant **données OT**, **signaux IT**,  et **pilotage global** dans une stack entièrement **open source**, **souveraine**, et **reproductible**.
 
----
+
 
 #  1. Vision d’ensemble
 
@@ -20,7 +20,7 @@ L’objectif de l’architecture est de fournir une **vision unifiée** des envi
 
 Le tout orchestré autour d’un pipeline **OpenTelemetry-first**.
 
----
+
 
 #  2. Architecture Globale
 
@@ -62,7 +62,7 @@ Le tout orchestré autour d’un pipeline **OpenTelemetry-first**.
                          └───────────────────────────────┘
 ```
 
----
+
 
 #  3. Composants Techniques
 
@@ -87,7 +87,7 @@ Le simulateur génère en continu des événements réalistes :
 * Erreurs API
 * Dépendances métiers
 
----
+
 
 ## 3.2. **OpenTelemetry Collector**
 
@@ -102,7 +102,7 @@ Fonctions :
 * Load balancing / retry
 * Export multi-backend
 
----
+
 
 ## 3.3. **VictoriaMetrics**
 
@@ -123,7 +123,7 @@ Avantages :
 * compatible PromQL
 * scalable pour l’industrie
 
----
+
 
 ## 3.4. **Tempo**
 
@@ -136,11 +136,11 @@ Permet :
 * de lier un événement OT (dérive pression) à un comportement IT ou IA
 * de voir des chaînes “bout en bout”.
 
----
+
 
 ## 3.5. **OpenSearch**
 
-Base de logs et d’événements IA.
+Base de logs 
 
 Stocke :
 
@@ -157,7 +157,6 @@ Permet :
 * corrélation cross-données
 * text analytics
 
----
 
 ## 3.6. **Grafana**
 
@@ -192,9 +191,8 @@ Dashboards :
 * vue end-to-end
 * root cause analysis
 
----
 
-# 🔗 4. Flux de Données
+#  4. Flux de Données
 
 ## 4.1. Collecte
 
@@ -212,11 +210,9 @@ Chaque signal est taggé :
 * `scenario: baseline/drift/fault`
 * `shift: day/night`
 * `incident_type: overheat/pressure/slow_cycle`
-* `model: mistral-7b`
-* `drift_score`
 * `operator_role: quality / maintenance / production`
 
----
+
 
 #  5. Cas d’usage supportés
 
@@ -240,7 +236,7 @@ Ex : trace Tempo reliant API → IA → SCADA → process.
 
 Latence, erreurs, qualité des signaux.
 
----
+
 
 #  6. Pourquoi l’open source ?
 
@@ -260,11 +256,11 @@ OTel = standard mondial.
 
 Vous payez l’infra, pas la licence.
 
-### ✔️ Adapté à l’industrie
+###  Adapté à l’industrie
 
 Vous intégrez vos propres KPI : scrap, énergie, OEE, IA drift…
 
----
+
 
 #  7. Avantages clés pour les industriels
 
@@ -276,7 +272,7 @@ Vous intégrez vos propres KPI : scrap, énergie, OEE, IA drift…
 * Zero lock-in
 * Reproductible en PoC ou production
 
----
+
 
 # 8. Conclusion
 
@@ -288,9 +284,9 @@ Cette architecture open source prouve qu’on peut :
 * fiabiliser la production
 * anticiper les dérives
 * améliorer la qualité
-* surveiller l’IA avec autant de rigueur qu’une machine
 
-C’est une base solide pour moderniser les usines, former les équipes et déployer des projets IA fiables et conformes.
+
+
 
 
 
