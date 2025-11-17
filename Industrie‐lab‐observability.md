@@ -2,7 +2,7 @@
 
 ---
 
-#  **Architecture d’Observabilité Industrielle – IT / OT / IA (Open Source & Souveraine)**
+#  **Architecture d’Observabilité Industrielle – IT / OT  (Open Source & Souveraine)**
 
 Ce document présente l’architecture complète d’un pipeline d’observabilité industrialisé, unifiant **données OT**, **signaux IT**,  et **pilotage global** dans une stack entièrement **open source**, **souveraine**, et **reproductible**.
 
@@ -133,7 +133,7 @@ Permet :
 
 * d’investiguer la cause d’un incident,
 * d’analyser le comportement d’un modèle IA,
-* de lier un événement OT (dérive pression) à un comportement IT ou IA
+* de lier un événement OT (dérive pression) à un comportement IT (ou IA)
 * de voir des chaînes “bout en bout”.
 
 
@@ -147,20 +147,20 @@ Stocke :
 * logs applicatifs
 * logs SCADA
 * erreurs OT
-* “AI inference events” (drift, hallucinations, guardrails, latence)
+* “AI inference events” (drift, hallucinations, guardrails, latence)---à venir
 * audit / conformité AI Act
 
 Permet :
 
 * recherche avancée
-* dashboards IA
+* dashboards IA(à venir)
 * corrélation cross-données
 * text analytics
 
 
 ## 3.6. **Grafana**
 
-Interface unifiée pour **OT + IT + IA**.
+Interface unifiée pour **OT + IT **.
 
 Dashboards :
 
@@ -178,7 +178,7 @@ Dashboards :
 * erreurs
 * temps de réponse
 
-### IA
+### IA (à venir)
 
 * latence modèles
 * drift score
@@ -200,7 +200,7 @@ Tout part du simulateur :
 
 * metrics → OTel → VM
 * traces → OTel → Tempo
-* logs / IA → OTel → OpenSearch
+* logs / (IA) → OTel → OpenSearch
 
 ## 4.2. Enrichissement OTel
 
@@ -220,17 +220,17 @@ Chaque signal est taggé :
 
 Ex : température + scrap qui augmentent → dégradation mécanique.
 
-## 5.2. Analyse de dérive IA (model drift)
+## 5.2. Analyse de dérive IA (model drift)---à venir
 
 Ex : drift_score + latence IA + hallucinations.
 
-## 5.3. Corrélation OT ↔ IA
+## 5.3. Corrélation OT ↔ IA (à venir)
 
 Ex : un incident sur ligne → modèle IA hallucine.
 
 ## 5.4. Analyse root-cause
 
-Ex : trace Tempo reliant API → IA → SCADA → process.
+Ex : trace Tempo reliant API  → SCADA → process.
 
 ## 5.5. SCADA (OPC-UA/Modbus) sous observabilité moderne
 
@@ -258,7 +258,7 @@ Vous payez l’infra, pas la licence.
 
 ###  Adapté à l’industrie
 
-Vous intégrez vos propres KPI : scrap, énergie, OEE, IA drift…
+Vous intégrez vos propres KPI : scrap, énergie, OEE…
 
 
 
@@ -266,7 +266,6 @@ Vous intégrez vos propres KPI : scrap, énergie, OEE, IA drift…
 
 * Détection anticipée des problèmes
 * Compréhension des dérives
-* Surveillance IA “comme une machine”
 * Vision unifiée OT + IT 
 * Support de la conformité AI Act / NIS2
 * Zero lock-in
