@@ -26,8 +26,8 @@ Le tout orchestré autour d’un pipeline **OpenTelemetry-first**.
 
 ```
                  ┌──────────────────────────────────────────────────────────┐
-                 │                        INDUSTRIE                         │
-                 │    (machines, lignes, SCADA, capteurs, opérateurs)   │
+                 │                        INDUSTRY                         │
+                 │    (machines, lines, SCADA, captors, operators)   │
                  └──────────────────────────────────────────────────────────┘
                                       │
                                       ▼
@@ -42,7 +42,7 @@ Le tout orchestré autour d’un pipeline **OpenTelemetry-first**.
                         │  - Metrics                   │
                         │  - Logs                      │
                         │  - Traces                    │
-                        │  - Enrichissement/Batching   │
+                        │  - Enrichiment/Batching   │
                         └─────────────────────────────┘
            ┌────────────────────────┬──────────────────────────┬────────────────────────┐
            │ Metrics                │ Traces                   │ Logs & IA Events        │
